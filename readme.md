@@ -14,11 +14,11 @@ In this task, we have created a CI/CD pipeline using Jenkins for a Python Flask 
 ### Implementation:
 I have used Jenkins hosted on my local machine.
 
-![Jenkins Setup](Picture42.png)
+![Jenkins Setup](screenshots/Picture42.png)
 
 Configured Python on my machine as it was already present.
 
-![Python Configuration](Picture43.png)
+![Python Configuration](screenshots/Picture43.png)
 
 ---
 
@@ -31,11 +31,11 @@ Configured Python on my machine as it was already present.
 ### Implementation:
 I have forked Python code and Flask app from Prashant's Github Repo.
 
-![GitHub Fork](Picture44.png)
+![GitHub Fork](screenshots/Picture44.png)
 
 Cloned this repo in my machine using Git.
 
-![Git Clone](Picture45.png)
+![Git Clone](screenshots/Picture45.png)
 
 ---
 
@@ -44,9 +44,9 @@ Cloned this repo in my machine using Git.
 ### Create Jenkinsfile
 Created a Jenkinsfile in the root of the Python application repository.
 
-![Jenkinsfile Creation](Picture46.png)
-![Jenkinsfile Content](Picture47.png)
-![Jenkinsfile Details](Picture48.png)
+![Jenkinsfile Creation](screenshots/Picture46.png)
+![Jenkinsfile Content](screenshots/Picture47.png)
+![Jenkinsfile Details](screenshots/Picture48.png)
 
 ### Pipeline Stages
 Defined a pipeline with the following stages:
@@ -54,16 +54,16 @@ Defined a pipeline with the following stages:
 - **Test**: Run unit tests using a testing framework like pytest
 - **Deploy**: If tests pass, deploy the application to a staging environment
 
-![Pipeline Configuration](Picture49.png)
-![Pipeline Stages](Picture50.png)
-![Pipeline Setup](Picture51.png)
+![Pipeline Configuration](screenshots/Picture49.png)
+![Pipeline Stages](screenshots/Picture50.png)
+![Pipeline Setup](screenshots/Picture51.png)
 
 ### Build Execution
 Flask Test was the name of my Python web application. After completing the above steps, I performed the build as shown in the screenshots below:
 
-![Build Process 1](Picture52.png)
-![Build Process 2](Picture53.png)
-![Build Process 3](Picture54.png)
+![Build Process 1](screenshots/Picture52.png)
+![Build Process 2](screenshots/Picture53.png)
+![Build Process 3](screenshots/Picture54.png)
 
 ---
 
@@ -75,10 +75,10 @@ Configure the pipeline to trigger a new build whenever changes are pushed to the
 ### Implementation:
 I have used Webhook which helps trigger the build whenever a change is pushed to the main branch of the repo.
 
-![Webhook Configuration 1](Picture55.png)
-![Webhook Configuration 2](Picture56.png)
-![Webhook Configuration 3](Picture57.png)
-![Webhook Setup](Picture58.png)
+![Webhook Configuration 1](screenshots/Picture55.png)
+![Webhook Configuration 2](screenshots/Picture56.png)
+![Webhook Configuration 3](screenshots/Picture57.png)
+![Webhook Setup](screenshots/Picture58.png)
 
 ---
 
@@ -89,17 +89,17 @@ Set up a notification system to alert via email when the build process fails or 
 
 ### Implementation:
 
-![Email Notification Setup 1](Picture59.png)
-![Email Notification Setup 2](Picture60.png)
-![Email Notification Setup 3](Picture61.png)
-![Email Notification Setup 4](Picture62.png)
-![Email Notification Setup 5](Picture63.png)
-![Email Notification Setup 6](Picture64.png)
+![Email Notification Setup 1](screenshots/Picture59.png)
+![Email Notification Setup 2](screenshots/Picture60.png)
+![Email Notification Setup 3](screenshots/Picture61.png)
+![Email Notification Setup 4](screenshots/Picture62.png)
+![Email Notification Setup 5](screenshots/Picture63.png)
+![Email Notification Setup 6](screenshots/Picture64.png)
 
 ### Email Confirmation
 This is the confirmation I received on my email after the build was successful.
 
-![Email Confirmation](Picture65.png)
+![Email Confirmation](screenshots/Picture65.png)
 
 ---
 
@@ -113,8 +113,8 @@ This is the confirmation I received on my email after the build was successful.
 
 ### Implementation:
 
-![GitHub Repository Setup 1](Picture66.png)
-![GitHub Repository Setup 2](Picture67.png)
+![GitHub Repository Setup 1](screenshots/Picture66.png)
+![GitHub Repository Setup 2](screenshots/Picture67.png)
 
 ---
 
@@ -126,8 +126,8 @@ This is the confirmation I received on my email after the build was successful.
 
 ### Implementation:
 
-![Workflow Directory](Picture68.png)
-![Workflow YAML](Picture69.png)
+![Workflow Directory](screenshots/Picture68.png)
+![Workflow YAML](screenshots/Picture69.png)
 
 ---
 
@@ -143,8 +143,8 @@ Define a workflow that performs the following jobs:
 
 ### Implementation:
 
-![Workflow Steps 1](Picture70.png)
-![Workflow Steps 2](Picture71.png)
+![Workflow Steps 1](screenshots/Picture70.png)
+![Workflow Steps 2](screenshots/Picture71.png)
 
 **Note**: Dependencies were not needed to install as Python was already present on my machine.
 
@@ -157,7 +157,7 @@ Use GitHub Secrets to store sensitive information required for deployments (e.g.
 
 ### Implementation:
 
-![GitHub Secrets Configuration](Picture52.png)
+![GitHub Secrets Configuration](screenshots/Picture52.png)
 
 ---
 
