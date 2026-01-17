@@ -35,13 +35,15 @@ In this task we have to create a CI/CD pipeline using Jenkins
 
 - Cloned this repo in my machine using Git
 
+![Jenkinsfile Creation](screenshots/Picture46.png)
+
 
 ---
 
 ### 3. Jenkins Pipeline:
 - Create a Jenkinsfile in the root of your Python application repository.
 
-![Jenkinsfile Creation](screenshots/Picture46.png)
+
 ![Jenkinsfile Content](screenshots/Picture47.png)
 ![Jenkinsfile Details](screenshots/Picture48.png)
 
