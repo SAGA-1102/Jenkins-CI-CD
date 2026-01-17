@@ -47,12 +47,14 @@ In this task we have to create a CI/CD pipeline using Jenkins
 ![Jenkinsfile Content](screenshots/Picture47.png)
 ![Jenkinsfile Details](screenshots/Picture48.png)
 
+![Pipeline Configuration](screenshots/Picture49.png)
+
 - Define a pipeline with the following stages:
   - Build: Install dependencies using pip.
   - Test: Run unit tests using a testing framework like pytest.
   - Deploy: If tests pass, deploy the application to a staging environment.
 
-![Pipeline Configuration](screenshots/Picture49.png)
+
 ![Pipeline Stages](screenshots/Picture50.png)
 ![Pipeline Build](screenshots/Picture51.png)
 
