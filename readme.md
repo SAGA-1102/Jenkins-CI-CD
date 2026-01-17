@@ -13,11 +13,15 @@ In this task we have to create a CI/CD pipeline using Jenkins
 
 ![Jenkins Setup](screenshots/Picture42.png)
 
-- Configured Python on my machine as it was already present in my machine
+
 
 ![Python Configuration](screenshots/Picture43.png)
 
 ---
+- Configured Python on my machine as it was already present in my machine
+
+![GitHub Fork](screenshots/Picture44.png)
+
 
 ### 2. Source Code:
 - Fork the provided Python web application repository on GitHub (provide a link to a sample Python web application repository).
