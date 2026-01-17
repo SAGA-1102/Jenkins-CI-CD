@@ -30,10 +30,11 @@ In this task we have to create a CI/CD pipeline using Jenkins
 **Implementation:**
 - I have forked Python code and flask app from Prashant's Github Repo
 
+![Git Clone](screenshots/Picture45.png)
+
 
 - Cloned this repo in my machine using Git
 
-![Git Clone](screenshots/Picture45.png)
 
 ---
 
