@@ -65,7 +65,7 @@ Flask Test was name of my Python web application after doing the steps above I p
 
 
 ![Build Process 2](screenshots/Picture53.png)
-![Build Process 3](screenshots/Picture54.png)
+
 
 ---
 
@@ -74,16 +74,19 @@ Flask Test was name of my Python web application after doing the steps above I p
 
 **Implementation:**
 - I have used Webhook which can help in Trigger the build whenever change is pushed in main branch of repo.
+![Build Process 3](screenshots/Picture54.png)
 
-![Webhook Configuration 1](screenshots/Picture55.png)
-![Webhook Configuration 2](screenshots/Picture56.png)
-![Webhook Configuration 3](screenshots/Picture57.png)
-![Webhook Configuration 4](screenshots/Picture58.png)
+
 
 ---
 
 ### 5. Notifications:
 - Set up a notification system to alert via email when the build process fails or succeeds.
+
+![Webhook Configuration 1](screenshots/Picture55.png)
+![Webhook Configuration 2](screenshots/Picture56.png)
+![Webhook Configuration 3](screenshots/Picture57.png)
+![Webhook Configuration 4](screenshots/Picture58.png)
 
 ![Email Notification Setup 1](screenshots/Picture59.png)
 ![Email Notification Setup 2](screenshots/Picture60.png)
