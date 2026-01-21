@@ -115,7 +115,6 @@ This is confirmation which I received on my mail after the build was successful.
 ![Email Notification Setup 4](screenshots/Picture62.png)
 
 ![GitHub Repository Setup 1](screenshots/Picture66.png)
-![GitHub Repository Setup 2](screenshots/Picture67.png)
 
 ---
 
@@ -139,6 +138,9 @@ This is confirmation which I received on my mail after the build was successful.
   - Build: If tests pass, prepare the application for deployment.
   - Deploy to Staging: Deploy the application to a staging environment when changes are pushed to the staging branch.
   - Deploy to Production: Deploy the application to production when a release is tagged.
+
+  ![GitHub Repository Setup 2](screenshots/Picture67.png)
+
 
 ![Workflow Steps 1](screenshots/Picture70.png)
 ![Workflow Steps 2](screenshots/Picture71.png)
