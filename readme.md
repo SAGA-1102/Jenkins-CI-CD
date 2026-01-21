@@ -149,6 +149,8 @@ This is confirmation which I received on my mail after the build was successful.
 
 **Note:** Dependencies were not needed install as python was already in my machine.
 
+![Workflow YAML](screenshots/Picture69.png)
+
 ---
 
 ### 4. Environment Secrets:
