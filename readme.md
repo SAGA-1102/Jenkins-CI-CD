@@ -127,7 +127,6 @@ This is confirmation which I received on my mail after the build was successful.
 ![Email Notification Setup 6](screenshots/Picture64.png)
 ![Email Confirmation](screenshots/Picture65.png)
 
-![Workflow YAML](screenshots/Picture69.png)
 
 ---
 
@@ -143,18 +142,20 @@ This is confirmation which I received on my mail after the build was successful.
   ![GitHub Repository Setup 2](screenshots/Picture67.png)
   ![Workflow Directory](screenshots/Picture68.png)
 
-![Workflow YAML](screenshots/Picture69.png)
-![Workflow Steps 1](screenshots/Picture70.png)
-![Workflow Steps 2](screenshots/Picture71.png)
+
+
 
 **Note:** Dependencies were not needed install as python was already in my machine.
-
+![Workflow YAML](screenshots/Picture69.png)
+![Workflow Steps 1](screenshots/Picture70.png)
 
 
 ---
 
 ### 4. Environment Secrets:
 - Use GitHub Secrets to store sensitive information required for deployments (e.g., deployment keys, API tokens).
+
+![Workflow Steps 2](screenshots/Picture71.png)
 
 ![GitHub Secrets Configuration](screenshots/Picture52.png)
 
