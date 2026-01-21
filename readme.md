@@ -126,7 +126,7 @@ This is confirmation which I received on my mail after the build was successful.
 ![Email Notification Setup 5](screenshots/Picture63.png)
 ![Email Notification Setup 6](screenshots/Picture64.png)
 ![Email Confirmation](screenshots/Picture65.png)
-![Workflow Directory](screenshots/Picture68.png)
+
 ![Workflow YAML](screenshots/Picture69.png)
 
 ---
@@ -141,6 +141,7 @@ This is confirmation which I received on my mail after the build was successful.
   ![GitHub Repository Setup 1](screenshots/Picture66.png)
 
   ![GitHub Repository Setup 2](screenshots/Picture67.png)
+  ![Workflow Directory](screenshots/Picture68.png)
 
 
 ![Workflow Steps 1](screenshots/Picture70.png)
