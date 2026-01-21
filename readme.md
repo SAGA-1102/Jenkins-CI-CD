@@ -57,12 +57,13 @@ In this task we have to create a CI/CD pipeline using Jenkins
 
 ![Pipeline Stages](screenshots/Picture50.png)
 ![Pipeline Build](screenshots/Picture51.png)
+![Build Process 1](screenshots/Picture52.png)
 
 **Build Execution:**
 
 Flask Test was name of my Python web application after doing the steps above I performed the build as it can seen in below screenshots
 
-![Build Process 1](screenshots/Picture52.png)
+
 ![Build Process 2](screenshots/Picture53.png)
 ![Build Process 3](screenshots/Picture54.png)
 
