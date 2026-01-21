@@ -157,7 +157,7 @@ This is confirmation which I received on my mail after the build was successful.
 
 ![Workflow Steps 2](screenshots/Picture71.png)
 
-![GitHub Secrets Configuration](screenshots/Picture52.png)
+
 
 ---
 
