@@ -90,8 +90,7 @@ Flask Test was name of my Python web application after doing the steps above I p
 
 ![Email Notification Setup 1](screenshots/Picture59.png)
 ![Email Notification Setup 2](screenshots/Picture60.png)
-![Email Notification Setup 3](screenshots/Picture61.png)
-![Email Notification Setup 4](screenshots/Picture62.png)
+
 ![Email Notification Setup 5](screenshots/Picture63.png)
 ![Email Notification Setup 6](screenshots/Picture64.png)
 
@@ -112,6 +111,9 @@ This is confirmation which I received on my mail after the build was successful.
 ### 1. Setup:
 - Use a provided Python application repository on GitHub (provide a link to a sample Python application repository).
 - Ensure the repository has a main branch and a staging branch.
+
+![Email Notification Setup 3](screenshots/Picture61.png)
+![Email Notification Setup 4](screenshots/Picture62.png)
 
 ![GitHub Repository Setup 1](screenshots/Picture66.png)
 ![GitHub Repository Setup 2](screenshots/Picture67.png)
