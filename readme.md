@@ -89,14 +89,15 @@ Flask Test was name of my Python web application after doing the steps above I p
 ![Webhook Configuration 4](screenshots/Picture58.png)
 
 ![Email Notification Setup 1](screenshots/Picture59.png)
-![Email Notification Setup 2](screenshots/Picture60.png)
 
 
 **Email Confirmation:**
 
 This is confirmation which I received on my mail after the build was successful.
+![Email Notification Setup 2](screenshots/Picture60.png)
 
-![Email Confirmation](screenshots/Picture65.png)
+
+
 
 ---
 
@@ -125,7 +126,7 @@ This is confirmation which I received on my mail after the build was successful.
 
 ![Email Notification Setup 5](screenshots/Picture63.png)
 ![Email Notification Setup 6](screenshots/Picture64.png)
-
+![Email Confirmation](screenshots/Picture65.png)
 ![Workflow Directory](screenshots/Picture68.png)
 ![Workflow YAML](screenshots/Picture69.png)
 
