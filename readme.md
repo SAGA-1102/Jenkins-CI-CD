@@ -143,13 +143,13 @@ This is confirmation which I received on my mail after the build was successful.
   ![GitHub Repository Setup 2](screenshots/Picture67.png)
   ![Workflow Directory](screenshots/Picture68.png)
 
-
+![Workflow YAML](screenshots/Picture69.png)
 ![Workflow Steps 1](screenshots/Picture70.png)
 ![Workflow Steps 2](screenshots/Picture71.png)
 
 **Note:** Dependencies were not needed install as python was already in my machine.
 
-![Workflow YAML](screenshots/Picture69.png)
+
 
 ---
 
