@@ -91,8 +91,6 @@ Flask Test was name of my Python web application after doing the steps above I p
 ![Email Notification Setup 1](screenshots/Picture59.png)
 ![Email Notification Setup 2](screenshots/Picture60.png)
 
-![Email Notification Setup 5](screenshots/Picture63.png)
-![Email Notification Setup 6](screenshots/Picture64.png)
 
 **Email Confirmation:**
 
@@ -123,6 +121,10 @@ This is confirmation which I received on my mail after the build was successful.
 ### 2. GitHub Actions Workflow:
 - Create a .github/workflows directory in your repository.
 - Inside the directory, create a YAML file to define the workflow.
+
+
+![Email Notification Setup 5](screenshots/Picture63.png)
+![Email Notification Setup 6](screenshots/Picture64.png)
 
 ![Workflow Directory](screenshots/Picture68.png)
 ![Workflow YAML](screenshots/Picture69.png)
